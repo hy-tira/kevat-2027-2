@@ -1,7 +1,7 @@
-title: Tietorakenteet ja algoritmit
-subtitle: kevät 2026
+title: Tietorakenteet ja algoritmit II
+subtitle: Kevät 2027
 lang: fi
-baseurl: "/kevat-2026"
+baseurl: "/kevat-2027"
 url: "https://tira.mooc.fi"
 theme-color: '#e76c97'
 
@@ -26,9 +26,6 @@ small_code_font: true
 # If you want a collection of pages for course material:
 collections:
   # In Finnish you might want to write e.g. "materiaali:" instead.
-  material_1:
-    output: true
-    permalink: /:title/
   material_2:
     output: true
     permalink: /:title/
